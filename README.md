@@ -3,6 +3,5 @@ The Weather Research and Forecasting (WRF) model is a widely used numerical tool
 <br>
 <br>
 Author : Rajan Yadav  
-<br>
 Organisation : Central University of Rajasthan  
 
